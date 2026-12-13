@@ -60,18 +60,7 @@
   .disc{font-size:12px;color:var(--dim);background:var(--panel2);border:1px solid var(--line);border-radius:8px;padding:10px;margin-top:14px}
   .num{font-variant-numeric:tabular-nums;color:var(--ink)}
 </style>
-<style id="octo-illustrations-style">
-.octo-illustrations{box-sizing:border-box;margin:24px auto;padding:20px;max-width:1100px;border:1px solid var(--line,#55727b);border-radius:14px;text-align:left;color:inherit;background:var(--card,transparent)}
-.octo-illustrations h2{font:500 1.5rem Georgia,serif;margin:0 0 12px;color:inherit}
-.octo-illustrations .octo-figures{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:18px}
-.octo-illustrations figure{margin:0;min-width:0}.octo-illustrations img{display:block;width:100%;height:330px;object-fit:contain;background:#f7f4ec;border-radius:8px}
-.octo-illustrations figcaption{font:14px/1.6 system-ui;color:inherit;margin:12px 0}
-.octo-illustrations .octo-context{font:15px/1.65 system-ui;color:inherit;margin:12px 0}
-.octo-illustrations .octo-source{font:12px/1.5 system-ui;opacity:.85}
-.octo-illustrations button,.octo-illustrations a{display:inline-block;border:1px solid currentColor;border-radius:8px;padding:8px 12px;background:transparent;color:inherit;font:14px system-ui;cursor:pointer;text-decoration:none;margin:8px 8px 8px 0}
-.octo-illustrations.octo-expanded .octo-figures{grid-template-columns:1fr}.octo-illustrations.octo-expanded img{height:auto}
-@media print{.octo-illustrations img{height:auto}.octo-illustrations button{display:none}}
-</style></head>
+<style id="octo-applied-style">.octo-applied{box-sizing:border-box;margin:24px 0;padding:16px;border:1px solid #687d8d;border-radius:12px;max-width:100%;min-width:0;overflow:auto}.octo-applied figure.fviva,.octo-applied figure{box-sizing:border-box;min-width:0;margin:0;max-width:100%;width:100%}.octo-applied figure img{display:block;width:100%;height:auto;max-height:none;object-fit:contain;border-radius:8px}.octo-applied figure.fviva figcaption,.octo-applied details,.octo-applied .octo-question{font:15px/1.65 system-ui;margin-top:12px}.octo-applied summary,.octo-applied button{cursor:pointer}.octo-applied button{padding:9px 12px;margin:8px 6px 8px 0;border:1px solid currentColor;border-radius:6px;color:inherit;background:transparent;font:inherit}.octo-plate-dialog{box-sizing:border-box;width:96vw;max-width:1600px;max-height:94vh;padding:12px;background:#081322;color:#fff;border:1px solid #d0ad61;overflow:auto}.octo-plate-dialog img{display:block;width:100%;max-width:none;height:auto}.octo-plate-dialog.octo-original img{width:auto;max-width:none}.octo-dialog-tools{position:sticky;top:0;left:0;display:flex;flex-wrap:wrap;gap:8px;background:#081322;z-index:1}.octo-plate-dialog::backdrop{background:#000c}@media print{.octo-applied button{display:none}}</style></head>
 <body>
 <header>
   <div class="kicker">FILTRA · DIALISA · braço 3 do hexápode · módulo M7</div>
@@ -83,15 +72,7 @@
     <a class="soon">RESPIRA</a><a class="soon">CHOCA</a><span class="ativo">FILTRA</span>
     <a class="soon">ALIMENTA</a><a class="soon">METABOLIZA</a><a class="soon">CONSCIÊNCIA</a>
   </nav>
-</header><!-- octo-illustrations:begin -->
-<section class="octo-illustrations" aria-label="Pranchas relacionadas ao módulo">
-<h2>O mecanismo em imagens</h2>
-<p class="octo-context">Identifique a posição do túbulo distal e compare seu papel com os segmentos anteriores do néfron.</p><div class="octo-figures"><figure data-atlas-id="HEX-G016-155"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNjAwIDEyMDAiIHJvbGU9ImltZyI+PHRpdGxlPlTDumJ1bG8gZGlzdGFsPC90aXRsZT48ZGVzYz5BanVzdGUgZmlubyBkbyBmaWx0cmFkbzwvZGVzYz48cmVjdCB3aWR0aD0iMTYwMCIgaGVpZ2h0PSIxMjAwIiBmaWxsPSIjRjdGNEVDIi8+PHRleHQgeD0iNzIiIHk9IjkyIiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iMjQiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMxRDRFN0EiPkhFWMOBUE9ERSDCtyBORUZST0xPR0lBPC90ZXh0Pjx0ZXh0IHg9IjcyIiB5PSIxNjUiIGZvbnQtZmFtaWx5PSJHZW9yZ2lhIiBmb250LXNpemU9IjU4IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMkIyRTM0Ij5Uw7pidWxvIGRpc3RhbDwvdGV4dD48dGV4dCB4PSI3NCIgeT0iMjEwIiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iMjUiIGZpbGw9IiM2QTcyN0EiPkFqdXN0ZSBmaW5vIGRvIGZpbHRyYWRvPC90ZXh0PjxsaW5lIHgxPSI3MiIgeTE9IjI0MCIgeDI9IjE1MjgiIHkyPSIyNDAiIHN0cm9rZT0iI0RDRDJCRSIgc3Ryb2tlLXdpZHRoPSIzIi8+PHJlY3QgeD0iNzIiIHk9IjI3OCIgd2lkdGg9IjE0NTYiIGhlaWdodD0iNzYwIiByeD0iMjgiIGZpbGw9IiNGRkZERjgiIHN0cm9rZT0iI0RDRDJCRSIgc3Ryb2tlLXdpZHRoPSIyIi8+PHJlY3QgeD0iMTgwIiB5PSI0NzAiIHdpZHRoPSI4NTAiIGhlaWdodD0iMzEwIiByeD0iMjQiIGZpbGw9IiNGOEQ5QjciIHN0cm9rZT0iIzJCMkUzNCIgc3Ryb2tlLXdpZHRoPSI1Ii8+PHBhdGggZD0iTTE4MCA0NzAgUTYwNSAzNTAgMTAzMCA0NzAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzE2OTZBMyIgc3Ryb2tlLXdpZHRoPSIyNCIvPjxnIGZpbGw9IiNFQUI2OEMiIHN0cm9rZT0iI0M0NUEzQyIgc3Ryb2tlLXdpZHRoPSIzIj48cmVjdCB4PSIyMjUiIHk9IjUwMCIgd2lkdGg9Ijk1IiBoZWlnaHQ9IjIzMCIgcng9IjI2Ii8+PHJlY3QgeD0iMzU1IiB5PSI1MDAiIHdpZHRoPSI5NSIgaGVpZ2h0PSIyMzAiIHJ4PSIyNiIvPjxyZWN0IHg9IjQ4NSIgeT0iNTAwIiB3aWR0aD0iOTUiIGhlaWdodD0iMjMwIiByeD0iMjYiLz48cmVjdCB4PSI2MTUiIHk9IjUwMCIgd2lkdGg9Ijk1IiBoZWlnaHQ9IjIzMCIgcng9IjI2Ii8+PHJlY3QgeD0iNzQ1IiB5PSI1MDAiIHdpZHRoPSI5NSIgaGVpZ2h0PSIyMzAiIHJ4PSIyNiIvPjxyZWN0IHg9Ijg3NSIgeT0iNTAwIiB3aWR0aD0iOTUiIGhlaWdodD0iMjMwIiByeD0iMjYiLz48L2c+PGcgc3Ryb2tlPSIjMTY5NkEzIiBzdHJva2Utd2lkdGg9IjkiIGZpbGw9IiMxNjk2QTMiPjxsaW5lIHgxPSIxMDgwIiB5MT0iNDkwIiB4Mj0iMTMzMCIgeTI9IjQ5MCIvPjxwb2x5Z29uIHBvaW50cz0iMTMzMCw0OTAgMTMwMCw0NzMgMTMwMCw1MDciLz48bGluZSB4MT0iMTA4MCIgeTE9IjU3NSIgeDI9IjEzMzAiIHkyPSI1NzUiLz48cG9seWdvbiBwb2ludHM9IjEzMzAsNTc1IDEzMDAsNTU4IDEzMDAsNTkyIi8+PGxpbmUgeDE9IjEwODAiIHkxPSI2NjAiIHgyPSIxMzMwIiB5Mj0iNjYwIi8+PHBvbHlnb24gcG9pbnRzPSIxMzMwLDY2MCAxMzAwLDY0MyAxMzAwLDY3NyIvPjxsaW5lIHgxPSIxMDgwIiB5MT0iNzQ1IiB4Mj0iMTMzMCIgeTI9Ijc0NSIvPjxwb2x5Z29uIHBvaW50cz0iMTMzMCw3NDUgMTMwMCw3MjggMTMwMCw3NjIiLz48L2c+PGcgZm9udC1mYW1pbHk9IkFyaWFsIiBmb250LXNpemU9IjI0IiBmaWxsPSIjMTY5NkEzIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj48dGV4dCB4PSIxMTk1IiB5PSI0NzUiPk5hQ2w8L3RleHQ+PHRleHQgeD0iMTE5NSIgeT0iNTYwIj5DYcKy4oG6PC90ZXh0Pjx0ZXh0IHg9IjExOTUiIHk9IjY0NSI+S+KBujwvdGV4dD48dGV4dCB4PSIxMTk1IiB5PSI3MzAiPkjigbo8L3RleHQ+PC9nPjx0ZXh0IHg9IjcyIiB5PSIxMTQ1IiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iMjAiIGZpbGw9IiM2QTcyN0EiPkhFWC1HMDE2LTE1NSDCtyBIZXjDoXBvZGUgwrcgRzAxNjwvdGV4dD48L3N2Zz4=" alt="Segmento tubular distal com setas de transporte de NaCl, Ca2+, K+ e H+." loading="lazy" decoding="async"><figcaption><strong>Fig. OCTO 1 · Túbulo distal.</strong> Segmento tubular distal com setas de transporte de NaCl, Ca2+, K+ e H+. <span class="octo-source">[HEX-G016-155]</span></figcaption></figure><figure data-atlas-id="HEX-G016-151"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNjAwIDEyMDAiIHJvbGU9ImltZyI+PHRpdGxlPk7DqWZyb248L3RpdGxlPjxkZXNjPlVuaWRhZGUgZnVuY2lvbmFsIGRvIHJpbTwvZGVzYz4KPHJlY3Qgd2lkdGg9IjE2MDAiIGhlaWdodD0iMTIwMCIgZmlsbD0iI0Y3RjRFQyIvPjx0ZXh0IHg9IjcyIiB5PSI5MiIgZm9udC1mYW1pbHk9IkFyaWFsIiBmb250LXNpemU9IjI0IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMUQ0RTdBIj5IRVjDgVBPREUgwrcgTkVGUk9MT0dJQTwvdGV4dD4KPHRleHQgeD0iNzIiIHk9IjE2NSIgZm9udC1mYW1pbHk9Ikdlb3JnaWEiIGZvbnQtc2l6ZT0iNTgiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMyQjJFMzQiPk7DqWZyb248L3RleHQ+Cjx0ZXh0IHg9Ijc0IiB5PSIyMTAiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIyNSIgZmlsbD0iIzZBNzI3QSI+VW5pZGFkZSBmdW5jaW9uYWwgZG8gcmltPC90ZXh0Pgo8bGluZSB4MT0iNzIiIHkxPSIyNDAiIHgyPSIxNTI4IiB5Mj0iMjQwIiBzdHJva2U9IiNEQ0QyQkUiIHN0cm9rZS13aWR0aD0iMyIvPgo8cmVjdCB4PSI3MiIgeT0iMjc4IiB3aWR0aD0iMTQ1NiIgaGVpZ2h0PSI3NjAiIHJ4PSIyOCIgZmlsbD0iI0ZGRkRGOCIgc3Ryb2tlPSIjRENEMkJFIiBzdHJva2Utd2lkdGg9IjIiLz48Y2lyY2xlIGN4PSIzOTAiIGN5PSI0NzAiIHI9IjEwMCIgZmlsbD0iI0Y0REREOSIgc3Ryb2tlPSIjQjI0NzNGIiBzdHJva2Utd2lkdGg9IjYiLz4KPHBhdGggZD0iTTM2MCA0NzAgQzM5MCA0MTAgNDUwIDQyMCA0NzAgNDcwIEM0NDUgNTMwIDM5MCA1MzAgMzYwIDQ3MFoiIGZpbGw9IiNCMjQ3M0YiIG9wYWNpdHk9Ii43NSIvPgo8cGF0aCBkPSJNNDkwIDQ3MCBDNjUwIDQ3MCA1OTAgNjIwIDcyMCA2NTAgQzg1MCA2ODAgNzIwIDgzMCA5MDAgODUwIiBmaWxsPSJub25lIiBzdHJva2U9IiNDNDVBM0MiIHN0cm9rZS13aWR0aD0iMjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPgo8cGF0aCBkPSJNOTAwIDg1MCBIMTE4MCBWNDcwIiBmaWxsPSJub25lIiBzdHJva2U9IiNEMzlBMkUiIHN0cm9rZS13aWR0aD0iMjQiLz4KPHRleHQgeD0iMjUwIiB5PSI2NTAiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIyNiIgZmlsbD0iIzJCMkUzNCI+Z2xvbcOpcnVsbzwvdGV4dD48dGV4dCB4PSI2NDAiIHk9IjYxMCIgZm9udC1mYW1pbHk9IkFyaWFsIiBmb250LXNpemU9IjI2IiBmaWxsPSIjMkIyRTM0Ij50w7pidWxvczwvdGV4dD48dGV4dCB4PSIxMTAwIiB5PSI0NDAiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIyNiIgZmlsbD0iIzJCMkUzNCI+Y29sZXRvcjwvdGV4dD48dGV4dCB4PSI3MiIgeT0iMTE0NSIgZm9udC1mYW1pbHk9IkFyaWFsIiBmb250LXNpemU9IjIwIiBmaWxsPSIjNkE3MjdBIj5IRVgtRzAxNi0xNTEgwrcgSGV4w6Fwb2RlIMK3IEcwMTY8L3RleHQ+PC9zdmc+" alt="Esquema completo do néfron com glomérulo, túbulos e ducto coletor." loading="lazy" decoding="async"><figcaption><strong>Fig. OCTO 2 · Néfron.</strong> Esquema completo do néfron com glomérulo, túbulos e ducto coletor. <span class="octo-source">[HEX-G016-151]</span></figcaption></figure></div>
-<button type="button" aria-pressed="false" onclick="const section=this.closest('.octo-illustrations');const expanded=section.classList.toggle('octo-expanded');this.setAttribute('aria-pressed',expanded);this.textContent=expanded?'Reduzir pranchas':'Ampliar pranchas'">Ampliar pranchas</button>
-<a href="https://drmcoelho.github.io/atlas.html?modulo=Filtra%2Ffiltra7.html">Ver estas pranchas no Atlas ↗</a>
-<p class="octo-source">Pranchas esquemáticas do acervo Hexápode. A seleção relaciona a figura ao tema desta aula. Revisões clínicas e editoriais do acervo permanecem pendentes nos metadados de origem.</p>
-</section>
-<!-- octo-illustrations:end -->
+</header>
 
 <div class="wrap">
   <a href="filtra.html">&larr; índice do braço FILTRA</a>
@@ -108,8 +89,7 @@
   <section class="tab on" id="tab-conceito">
     <div class="panel">
       <h3>Conceito — o túbulo distal e o tiazídico, ilustrado</h3>
-      <figure class="fviva"><img src="assets/m7/atlas-tcd.webp" alt="Túbulo contorcido distal: NCC, manejo do cálcio e o sítio do tiazídico" loading="lazy">
-        <figcaption><b>Prancha-síntese (autoral).</b> A célula do TCD com o NCC, o manejo de Ca²⁺ (TRPV5) sob o PTH e o sítio do tiazídico — incluindo o paradoxo do cálcio: o tiazídico aumenta a natriurese mas REDUZ o cálcio urinário.</figcaption></figure>
+      <!-- octo-applied:begin --><section class="octo-applied" aria-label="Distal — natriurese e calciúria podem divergir"><h4>Distal — natriurese e calciúria podem divergir</h4><figure class="fviva" data-atlas-id="OCTO-APLICADA-013"><img src="assets/m7/prancha-distal-aplicada-v4.webp" alt="O NCC apical reabsorve NaCl. O cálcio usa uma rota distinta, com entrada por TRPV5 e saída basolateral por NCX e PMCA. O NCX traz Na⁺ para a célula enquanto extrude Ca²⁺. A hipocalciúria associada aos tiazídicos envolve também a adaptação proximal ao balanço de sódio e volume." loading="lazy" decoding="async" width="1536" height="1024"><figcaption>O NCC apical reabsorve NaCl. O cálcio usa uma rota distinta, com entrada por TRPV5 e saída basolateral por NCX e PMCA. O NCX traz Na⁺ para a célula enquanto extrude Ca²⁺. A hipocalciúria associada aos tiazídicos envolve também a adaptação proximal ao balanço de sódio e volume.</figcaption></figure><button type="button" onclick="this.nextElementSibling.showModal()">Ampliar e explorar a prancha</button><dialog class="octo-plate-dialog" aria-label="Distal — natriurese e calciúria podem divergir ampliada"><div class="octo-dialog-tools"><button type="button" onclick="this.closest('dialog').close()">Fechar ampliação</button><button type="button" aria-pressed="false" onclick="const d=this.closest('dialog');const full=d.classList.toggle('octo-original');this.setAttribute('aria-pressed',full);this.textContent=full?'Ajustar à tela':'Ver tamanho original'">Ver tamanho original</button></div><img src="assets/m7/prancha-distal-aplicada-v4.webp" alt="O NCC apical reabsorve NaCl. O cálcio usa uma rota distinta, com entrada por TRPV5 e saída basolateral por NCX e PMCA. O NCX traz Na⁺ para a célula enquanto extrude Ca²⁺. A hipocalciúria associada aos tiazídicos envolve também a adaptação proximal ao balanço de sódio e volume." loading="lazy" width="1536" height="1024"></dialog><p class="octo-question"><b>Preveja antes de revelar.</b> A menor calciúria pode ser atribuída apenas ao NCX distal?</p><details><summary>Conferir o mecanismo e os limites do exemplo</summary><p>Não. O mapa identifica o transporte distal, mas a resposta do néfron inteiro importa. A contração de volume pode elevar a reabsorção proximal de Na⁺, água e Ca²⁺ e contribuir para menos cálcio na urina. Estudos experimentais demonstraram hipocalciúria mesmo sem a via ativa distal de TRPV5. Além disso, TFG abaixo de 30 não é um limiar universal de ineficácia da classe. O ensaio CLICK demonstrou efeito anti-hipertensivo da clortalidona em DRC avançada. O fator de atenuação por TFG do laboratório permanece uma simplificação, não uma previsão clínica de toda a classe.</p><p><a href="https://www.jci.org/articles/view/24134/" target="_blank" rel="noopener">Referência 1</a> · <a href="https://www.nejm.org/doi/full/10.1056/NEJMoa2110730" target="_blank" rel="noopener">Referência 2</a></p></details><p><a href="https://drmcoelho.github.io/atlas.html?modulo=Filtra/filtra7.html&amp;camada=illustrated" target="_blank" rel="noopener">Ver esta prancha no Atlas</a></p></section><!-- octo-applied:end -->
       <p class="sub" style="margin-top:0"><b>O TCD faz o ajuste fino — homeostasia do Na e do Ca.</b> Reabsorve o
       último Na pelo NCC e regula o cálcio. As Fig. 1–13 voltam no Caso, na Trilha e na Avaliação (algumas
       reaparecem nos exercícios). Atribuição em <code>CREDITS.md</code> (em curadoria).</p>
@@ -130,12 +110,11 @@
           Bloquear o NCC prejudica a diluição → risco de <b>hiponatremia</b>.</figcaption></figure>
         <figure class="fviva"><img src="assets/m7/ncc-tiazidico.svg" alt="Tiazídico bloqueia o NCC: efeitos e usos" loading="lazy">
           <figcaption><b>Fig. 4 · A chave do NCC.</b> HCTZ 12,5–50 / clortalidona 12,5–25 / indapamida 1,5–2,5 mg →
-          natriurese de teto baixo (1ª linha na HAS), retém Ca, perde eficácia na TFG &lt; 30.</figcaption></figure>
+          natriurese de teto menor que a de alça, redução de calciúria em muitos contextos. TFG baixa não implica ineficácia universal da classe.</figcaption></figure>
       </div>
 
       <h4>2. O cálcio no TCD e o paradoxo do tiazídico</h4>
-      <p class="sub">O Ca²⁺ entra pelo <b>TRPV5</b> e sai pela troca <b>Na/Ca</b> (NCX). O tiazídico, ao baixar o Na
-      intracelular, faz o NCX puxar mais Ca²⁺ → <b>retém cálcio</b> (hipocalciúria).</p>
+      <p class="sub">O Ca²⁺ entra pelo <b>TRPV5</b> e sai pela troca <b>Na/Ca</b> (NCX). O mapa distal ajuda a localizar essa via, mas a <b>hipocalciúria</b> dos tiazídicos também envolve maior reabsorção proximal de Ca associada ao balanço de sódio e volume. Não deve ser explicada apenas pelo NCX.</p>
       <div class="frow">
         <div class="concept" id="draw-ca"></div>
         <figure class="fviva"><img src="assets/m7/manejo-calcio-distal.svg" alt="Manejo do cálcio no TCD: TRPV5 e troca Na/Ca" loading="lazy">
@@ -145,8 +124,7 @@
           <figcaption><b>Fig. 6 · TRPV5.</b> O canal de entrada de Ca²⁺, regulado por PTH e vitamina D (eixo
           ósseo-mineral, M12). É o ponto de ajuste fino do Ca urinário.</figcaption></figure>
         <figure class="fviva"><img src="assets/m7/paradoxo-calcio-tiazidico.svg" alt="Paradoxo do cálcio: tiazídico retém Ca" loading="lazy">
-          <figcaption><b>Fig. 7 · O paradoxo do cálcio.</b> NCC bloqueado → Na intracelular↓ → NCX acelera → mais Ca
-          ao sangue → <b>menos Ca urinário</b>. Uso: litíase cálcica, osteoporose (oposto do de alça).</figcaption></figure>
+          <figcaption><b>Fig. 7 · O paradoxo do cálcio.</b> O bloqueio do NCC e a adaptação do néfron podem reduzir o Ca urinário. A via distal desenhada não explica sozinha a hipocalciúria; a resposta proximal ao balanço de volume também participa.</figcaption></figure>
       </div>
 
       <h4>3. Os tiazídicos — sítio, efeitos e teto baixo</h4>
@@ -202,9 +180,7 @@
 
       <div class="step"><b>Ato 2.</b> <i>Dois coelhos.</i> Por que o tiazídico ajuda também a litíase de cálcio (Fig. 7)?
         <div><button class="act" data-rev="r2">Revelar</button></div>
-        <div class="reveal" id="r2">Pelo <b>paradoxo do cálcio</b>: bloquear o NCC baixa o Na intracelular → o NCX puxa
-          mais Ca²⁺ ao sangue → <b>menos Ca na urina</b> (hipocalciúria) → menos pedras. No Lab, veja o Ca urinário
-          cair com a dose.</div></div>
+        <div class="reveal" id="r2">Pelo <b>paradoxo do cálcio</b>: a natriurese pode coexistir com menor calciúria. A maior reabsorção proximal de Ca em resposta ao balanço de volume é importante, além do manejo distal. O Lab representa o efeito final de modo simplificado, sem prever individualmente recorrência de cálculos.</div></div>
 
       <div class="step"><b>Ato 3.</b> Começamos <b>hidroclorotiazida 25 mg</b>. Subir para 100 mg dá muito mais efeito (Fig. 11)?
         <div><button class="act" data-rev="r3">Revelar</button></div>
@@ -218,8 +194,7 @@
 
       <div class="step"><b>Ato 5.</b> <i>Outro doente</i> com TFG 22. O tiazídico vai funcionar (Fig. 4)?
         <div><button class="act" data-rev="r5">Revelar</button></div>
-        <div class="reveal" id="r5"><b>Quase não.</b> O tiazídico <b>perde eficácia na TFG &lt; 30</b> — aqui usa-se
-          diurético de alça (que funciona na TFG baixa). Contraste do M6. No Lab, baixe a TFG e veja a FENa cair.</div></div>
+        <div class="reveal" id="r5"><b>O resultado depende do contexto.</b> TFG abaixo de 30 não determina ineficácia de toda a classe. O ensaio CLICK demonstrou efeito anti-hipertensivo da clortalidona em DRC avançada. No Lab, a queda de FENa com a TFG é uma hipótese do modelo, não uma regra para escolher um diurético.</div></div>
 
       <div class="step"><b>Ato 6.</b> <i>Comparação.</i> Por que o de alça PERDE Ca e o tiazídico RETÉM (Fig. 7/13)?
         <div><button class="act" data-rev="r6">Revelar</button></div>
@@ -250,8 +225,7 @@
         pouco Na para reabsorver → FENa máxima ~5% (vs ~25% do de alça).</p></details>
       <details><summary>3. Como o Ca²⁺ é reabsorvido no TCD?</summary><p>Entra pelo TRPV5 (apical) e sai pela troca
         Na/Ca (NCX, basal), que depende do Na intracelular baixo.</p></details>
-      <details><summary>4. Qual o paradoxo do cálcio?</summary><p>O tiazídico bloqueia o NCC → Na intracelular↓ → o
-        NCX puxa mais Ca²⁺ ao sangue → <b>retém Ca</b> (hipocalciúria).</p></details>
+      <details><summary>4. Qual o paradoxo do cálcio?</summary><p>O tiazídico bloqueia NCC, mas a <b>redução da calciúria</b> envolve adaptação proximal e distal. A contração de volume pode elevar a reabsorção proximal de Na, água e Ca; não se deve atribuir todo o efeito ao NCX.</p></details>
       <details><summary>5. Qual o uso clínico desse paradoxo?</summary><p>Litíase por hipercalciúria e osteoporose
         (reter Ca). É o oposto do diurético de alça, que perde Ca (usado na hipercalcemia).</p></details>
       <details><summary>6. Por que o tiazídico causa hipocalemia?</summary><p>Entrega mais Na ao ducto coletor → o
@@ -260,8 +234,7 @@
         máxima → retém água livre → hiponatremia (clássica em idosas).</p></details>
       <details><summary>8. Que outros distúrbios metabólicos?</summary><p>Hiperuricemia, hiperglicemia,
         hiperlipidemia, hipomagnesemia. "Hiper-tudo, exceto o Ca; hipo no Na e no K".</p></details>
-      <details><summary>9. Por que perde eficácia na TFG baixa?</summary><p>Precisa ser filtrado/entregue ao TCD;
-        com TFG &lt; 30 quase não funciona — então usa-se diurético de alça.</p></details>
+      <details><summary>9. TFG baixa torna todo tiazídico ineficaz?</summary><p>Não. A resposta depende do agente e do contexto. Há evidência de efeito da clortalidona em DRC avançada. A atenuação por TFG no laboratório é uma simplificação, não um corte universal de eficácia.</p></details>
       <details><summary>10. HCTZ × clortalidona × indapamida?</summary><p>Mesma classe (NCC). Clortalidona é mais
         potente e de meia-vida longa; indapamida é tiazídico-símile. As doses diferem, o teto não.</p></details>
       <details><summary>11. Por que subir a dose rende pouco?</summary><p>A curva Emax satura cedo (12,5–25 mg perto
@@ -313,7 +286,7 @@
         <button class="act" data-preset="hctz">HCTZ 25 mg</button>
         <button class="act" data-preset="clor">Clortalidona 25 mg</button>
         <button class="act" data-preset="inda">Indapamida 2,5 mg</button>
-        <button class="act" data-preset="gfrbaixa">TFG baixa (ineficaz)</button>
+        <button class="act" data-preset="gfrbaixa">TFG baixa (modelo)</button>
         <button class="act" data-preset="gitelman">Gitelman</button>
       </div>
 
@@ -422,13 +395,13 @@ function refresh(){ var inp=readInputs(); var meta=FARMACOS[inp.droga]||FARMACOS
 function verdict(r,inp){ var v=$('veredito'), cls='b-good', msg;
   if(r.classe==='gitelman'){ cls='b-warn'; msg='Gitelman: NCC inativo → FENa '+fmt(r.FENa,1)+'%, hipoK ('+fmt(r.plasmaK,1)+'), hipocalciúria (Ca urin '+fmt(r.caUrinaria,2)+'). Tiazídico crônico genético.'; }
   else if(r.classe==='normal'){ cls='b-good'; msg='Sem tiazídico: NCC 100%, FENa basal, Ca urinário normal.'; }
-  else if(r.eficaciaGFR<0.5){ cls='b-bad'; msg='TFG baixa: o tiazídico quase não funciona (FENa '+fmt(r.FENa,1)+'%). Aqui é diurético de ALÇA.'; }
+  else if(r.eficaciaGFR<0.5){ cls='b-bad'; msg='Modelo com TFG baixa: resposta de natriurese atenuada (FENa '+fmt(r.FENa,1)+'%). Não representa ineficácia universal da classe.'; }
   else { cls='b-warn'; msg='Tiazídico ativo: bloqueio '+fmt(r.nccBlock*100,0)+'%, FENa '+fmt(r.FENa,1)+'% (teto baixo), Ca urinário '+fmt(r.caUrinaria,2)+' (retém), K '+fmt(r.plasmaK,1)+'.'; }
   v.className='banner '+cls; v.textContent=msg; }
 function pearl(r,inp){ var p=$('lab-pearl'), ip=$('instr-pearl'), t;
   if(r.classe==='gitelman') t='PÉROLA: Gitelman = perda do NCC ≈ tiazídico para sempre → hipoK, hipoMg e HIPOcalciúria (Ca urin '+fmt(r.caUrinaria,2)+').';
   else if(r.nccBlock>0.2&&r.eficaciaGFR>=0.5) t='PÉROLA (paradoxo do Ca): o tiazídico RETÉM cálcio → Ca urinário '+fmt(r.caUrinaria,2)+' (↓). Por isso serve na litíase cálcica (oposto do de alça).';
-  else if(inp.droga!=='nenhum'&&r.eficaciaGFR<0.5) t='PÉROLA: na TFG baixa o tiazídico perde eficácia (FENa '+fmt(r.FENa,1)+'%). Troque por diurético de alça.';
+  else if(inp.droga!=='nenhum'&&r.eficaciaGFR<0.5) t='MODELO: a TFG baixa atenua a natriurese (FENa '+fmt(r.FENa,1)+'%). A escolha clínica exige contexto; não há corte universal de eficácia.';
   else t='O NCC reabsorve Na sem água (diluidor distal); teto baixo de natriurese (FENa máx ~5%).';
   p.textContent=t; ip.textContent=t; }
 function drawTcd(state){ var c=$('tcd-canvas'); if(!c) return; var ctx=null; try{ ctx=c.getContext&&c.getContext('2d'); }catch(e){ ctx=null; } if(!ctx||!ctx.clearRect) return;
@@ -497,13 +470,13 @@ function imgFig(slug,alt){ return '<img src="assets/m7/'+slug+'" alt="'+(alt||''
 function R0(extra){ var o={}; if(extra) for(var k in extra) o[k]=extra[k]; return tcd(o); }
 var TUTOR_ILUSTRADO=[
   {q:'A curva do tiazídico mostra um teto…',o:['alto (~25%)','baixo (~5%)','sem teto'],c:1,e:'Age depois da alça → sobra pouco Na → teto baixo.',fig:function(){return curveMini({droga:'hidroclorotiazida',dose:50},'HCTZ 50 mg');}},
-  {q:'Com TFG baixa, a curva do tiazídico…',o:['sobe','achata mais (perde eficácia)','não muda'],c:1,e:'O tiazídico perde força na TFG < 30.',fig:function(){return curveMini({droga:'hidroclorotiazida',dose:50,gfr:20},'TFG 20');}},
+  {q:'Neste modelo, com TFG baixa, a curva…',o:['sobe','achata mais (perde eficácia)','não muda'],c:1,e:'O motor atenua a resposta por TFG. A classe não é universalmente ineficaz abaixo de 30.',fig:function(){return curveMini({droga:'hidroclorotiazida',dose:50,gfr:20},'TFG 20');}},
   {q:'Clortalidona vs HCTZ na mesma dose: a curva…',o:['igual','sobe mais (mais potente)','some'],c:1,e:'Clortalidona é mais potente (EC50 menor).',fig:function(){return curveMini({droga:'clortalidona',dose:12.5},'clortalidona 12,5 mg');}},
   {q:'O tiazídico faz o Ca urinário…',o:['subir','cair (retém Ca)','não mudar'],c:1,e:'Paradoxo do cálcio: retém Ca → hipocalciúria.',fig:function(){return caBars(R0({droga:'hidroclorotiazida',dose:50}));}},
   {q:'E o potássio, com tiazídico?',o:['sobe','cai (hipoK)','não muda'],c:1,e:'Mais Na ao ducto → secreta K → hipocalemia.',fig:function(){return caBars(R0({droga:'hidroclorotiazida',dose:50}));}},
   {q:'A curva dose-resposta do tiazídico…',o:['é linear','satura cedo (Emax)','desce'],c:1,e:'efeito = Emax·D/(EC50+D); 12,5–25 mg já perto do teto.',fig:function(){return doseMini('hidroclorotiazida','HCTZ — Emax');}},
   {q:'Na figura, o NCC é bloqueado pelo…',o:['SGLT2i','tiazídico','vaptano'],c:1,e:'O tiazídico é a chave do NCC no TCD.',fig:function(){return imgFig('ncc-tiazidico.svg','NCC/tiazídico');}},
-  {q:'Na figura do paradoxo, o Ca vai…',o:['mais para a urina','mais para o sangue (retém)','some'],c:1,e:'Na intracelular↓ → NCX puxa mais Ca ao sangue → hipocalciúria.',fig:function(){return imgFig('paradoxo-calcio-tiazidico.svg','paradoxo do Ca');}},
+  {q:'Na figura do paradoxo, o Ca vai…',o:['mais para a urina','mais para o sangue (retém)','some'],c:1,e:'A adaptação proximal ao balanço de volume contribui para a hipocalciúria; o NCX não explica sozinho o efeito.',fig:function(){return imgFig('paradoxo-calcio-tiazidico.svg','paradoxo do Ca');}},
   {q:'Na figura do teto, o de alça chega a…',o:['~5%','~25%','~50%'],c:1,e:'O de alça tem teto alto (~25%); o tiazídico ~5%.',fig:function(){return imgFig('teto-baixo-vs-alca.svg','teto baixo × alça');}},
   {q:'Na figura dos efeitos, o tiazídico causa…',o:['hipocalemia + hiponatremia','hipercalemia','sem efeito'],c:0,e:'Hipo no Na e no K; hiper no Ca/úrico/glicose/lipídio.',fig:function(){return imgFig('tiazidico-efeitos.svg','efeitos');}},
   {q:'Na figura, Gitelman cursa com Ca urinário…',o:['alto','baixo (hipocalciúria)','normal'],c:1,e:'Como o tiazídico crônico: hipocalciúria (≠ Bartter).',fig:function(){return imgFig('gitelman-sindrome.svg','Gitelman');}},
@@ -514,10 +487,10 @@ var TUTOR_TEXTUAL=[
   {q:'O alvo do tiazídico é…',o:['NKCC2','NCC','ENaC'],c:1,e:'NCC (Na-Cl) no túbulo distal.'},
   {q:'O tiazídico é diurético de teto…',o:['alto','baixo','sem teto'],c:1,e:'FENa máx ~5% (vs ~25% do de alça).'},
   {q:'No cálcio, o tiazídico…',o:['perde Ca','retém Ca (hipocalciúria)','não mexe'],c:1,e:'Paradoxo do cálcio — útil em litíase/osteoporose.'},
-  {q:'O mecanismo do paradoxo é…',o:['bloquear o TRPV5','Na intracelular↓ → NCX puxa mais Ca','PTH alto'],c:1,e:'Menos Na dentro → mais troca Na/Ca → reabsorve Ca.'},
+  {q:'O mecanismo do paradoxo é…',o:['bloquear o TRPV5','Adaptação proximal e distal','PTH alto'],c:1,e:'A maior reabsorção proximal de Ca pode contribuir; o manejo distal também participa.'},
   {q:'O tiazídico causa, no potássio,…',o:['hipercalemia','hipocalemia','nada'],c:1,e:'Mais Na ao ducto → secreta K.'},
   {q:'A hiponatremia do tiazídico vem de…',o:['perder muito Na','prejudicar a diluição distal','reter K'],c:1,e:'O TCD é o diluidor distal; bloqueá-lo retém água livre.'},
-  {q:'Na TFG < 30, o tiazídico…',o:['funciona melhor','perde eficácia','é igual'],c:1,e:'Use diurético de alça na TFG baixa.'},
+  {q:'No modelo, ao reduzir a TFG, a natriurese…',o:['funciona melhor','perde eficácia','é igual'],c:1,e:'A atenuação é uma hipótese do motor, não uma regra clínica de ineficácia da classe.'},
   {q:'Clortalidona, comparada à HCTZ,…',o:['menos potente','mais potente e de meia-vida longa','igual'],c:1,e:'Mesma classe, maior potência/duração.'},
   {q:'O padrão metabólico do tiazídico é…',o:['hiper-tudo exceto Ca; hipo Na/K','hipo-tudo','sem alterações'],c:0,e:'HiperCa/úrico/glicose/lipídio; hipoNa/K/Mg.'},
   {q:'Gitelman é…',o:['perda do NKCC2','perda do NCC (≈ tiazídico crônico)','ENaC aberto'],c:1,e:'Hipocalciúria + hipoMg o separam de Bartter.'},
